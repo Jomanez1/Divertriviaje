@@ -406,7 +406,6 @@
   <img src="launchericon-512x512.png" alt="Divertriviaje Logo" class="splash-logo-img">
   <div class="splash-title">🌈 Divertriviaje!</div>
   <div class="splash-tagline">¡El concurso de preguntas más divertido! 🎉</div>
-  <button class="btn-splash" onclick="startSplash()">🚀 ¡Comenzar!</button>
 </div>
 
 <div class="confetti-container" id="confetti"></div>
@@ -1908,7 +1907,6 @@ function stopConfetti(){ document.getElementById('confetti').innerHTML=''; }
   }
 
   function startSplash() {
-    fallbackTTSOnGesture('splash-comenzar');
     var splash = document.getElementById('screen-splash');
     splash.classList.add('hide');
     setTimeout(function() {
@@ -1918,6 +1916,7 @@ function stopConfetti(){ document.getElementById('confetti').innerHTML=''; }
   }
 
   document.addEventListener('DOMContentLoaded', function() {
+    setTimeout(startSplash, 2000);
     var stars  = document.getElementById('splashStars');
     var emojis = ['⭐','🌟','✨','🎉','🎊','🌈','🎈','💫'];
     for (var i = 0; i < 18; i++) {
